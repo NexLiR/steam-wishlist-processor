@@ -1,0 +1,71 @@
+## =========================
+## Visual Studio
+## =========================
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## =========================
+## Build results
+## =========================
+
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## =========================
+## ASP.NET / ASP.NET Core
+## =========================
+
+appsettings.Development.json
+appsettings.Local.json
+
+## User secrets (ASP.NET Core)
+secrets.json
+
+## IIS / IIS Express
+.vscode/
+.vsconfig
+*.vsix
+
+## =========================
+## NuGet
+## =========================
+
+*.nupkg
+*.snupkg
+packages/
+packages.lock.json
+.nuget/
+
+## =========================
+## Publish / Deployment
+## =========================
+
+publish/
+wwwroot/lib/
+
+## =========================
+## Logs & temp files
+## =========================
+
+*.log
+*.tmp
+*.temp
+*.cache
+
+## =========================
+## OS generated files
+## =========================
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
